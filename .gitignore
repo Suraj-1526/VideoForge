@@ -1,0 +1,14 @@
+.DS_Store
+.idea
+.vscode
+
+node_modules/
+dist/
+.env
+*.log
+
+# generated videos
+backend/stories/
+
+# personal notes, not part of the project
+*.pdf
