@@ -103,3 +103,7 @@ Videos are made one at a time in `backend/stories/<id>/`. Work files are removed
 
 - Caption font: [Anton](https://fonts.google.com/specimen/Anton) by Vernon Adams, SIL Open Font License (`backend/assets/fonts/OFL.txt`)
 - Images by Cloudflare Workers AI / [Pollinations](https://pollinations.ai), voices by Microsoft Edge TTS
+
+## License
+
+MIT, see [LICENSE](LICENSE).
