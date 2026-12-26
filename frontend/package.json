@@ -1,7 +1,8 @@
 {
-  "name": "frontend",
+  "name": "videoforge-frontend",
+  "version": "1.0.0",
+  "description": "React frontend for VideoForge: paste a link, watch the progress, preview and download the video",
   "private": true,
-  "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
